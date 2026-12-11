@@ -29,19 +29,19 @@ const raidSchedule = [
     time: "12:00 PM",
     start: "2027-01-30T12:00:00-05:00",
     end: "2027-01-30T13:00:00-05:00",
-    login: "TBD",
-    display: "TBD",
+    login: "wiFiwarlord",
+    display: "WiFiWarlord",
     details: "TBD",
-    openSlot: true
+    openSlot: false
   },
    {
     time: "1:00 PM",
     start: "2027-01-30T13:00:00-05:00",
     end: "2027-01-30T14:00:00-05:00",
-    login: "TBD",
-    display: "TBD",
+    login: "patyd2008",
+    display: "patyd2008",
     details: "TBD",
-    openSlot: true
+    openSlot: false
   },
    {
     time: "2:00 PM",
@@ -56,10 +56,10 @@ const raidSchedule = [
     time: "3:00 PM",
     start: "2027-01-30T15:00:00-05:00",
     end: "2027-01-30T16:00:00-05:00",
-    login: "TBD",
-    display: "TBD",
+    login: "purpleninja1469",
+    display: "PurpleNinja1469",
     details: "TBD",
-    openSlot: true
+    openSlot: false
   },
   {
     time: "4:00 PM",
